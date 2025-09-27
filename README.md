@@ -1,2 +1,2 @@
 # WebAppDevProject
-*Web-based realestate shop*
+*Web-based realestate manager system*
